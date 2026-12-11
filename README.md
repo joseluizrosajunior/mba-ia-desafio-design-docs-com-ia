@@ -10,10 +10,10 @@ Repositório base do desafio: https://github.com/devfullcycle/mba-ia-desafio-des
 
 ## Ferramentas de IA utilizadas
 
-- **Muse (Spark), como subagente de implementação** — ferramenta principal de produção: leu a transcrição integralmente, mapeou o código-base, gerou os documentos e fez a auto-revisão final contra os critérios de aceite. O trabalho foi feito localmente, sem fork e sem push.
+- **Ferramenta de IA agêntica** — ferramenta principal de produção: leu a transcrição integralmente, mapeou o código-base, gerou os documentos e fez a auto-revisão final contra os critérios de aceite.
 - **Leitura direta dos arquivos do repositório** — em vez de pedir à IA um resumo genérico do código, cada padrão citado nos documentos foi verificado no arquivo real (ex.: `src/modules/orders/order.service.ts`, `src/shared/errors/http-errors.ts`, `prisma/schema.prisma`, `package.json`).
 
-Nenhuma outra ferramenta de IA (ChatGPT, Cursor, Copilot, Gemini) foi usada nesta produção. A escolha foi deliberada: um único modelo com acesso direto aos arquivos, para que cada afirmação sobre o código pudesse ser conferida no arquivo correspondente.
+Nenhuma outra ferramenta de IA (ChatGPT, Cursor, Copilot, Gemini) foi usada nesta produção. A escolha foi deliberada: uma única ferramenta com acesso direto aos arquivos, para que cada afirmação sobre o código pudesse ser conferida no arquivo correspondente.
 
 ## Workflow adotado
 
@@ -103,4 +103,4 @@ docs/
     └── ADR-006-reuso-dos-padroes-existentes.md
 ```
 
-Nada em `src/`, `prisma/`, `tests/` ou nas configurações foi modificado. Nenhum fork foi criado e nada foi enviado à plataforma Full Cycle — o trabalho está preparado localmente para revisão.
+Nada em `src/`, `prisma/`, `tests/` ou nas configurações foi modificado. Nada foi enviado à plataforma Full Cycle — o trabalho está no fork para revisão.
